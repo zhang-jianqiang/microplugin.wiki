@@ -1,4 +1,4 @@
-## 适用mciro版本
+## `go-mciro`版本
 
 * go micro v4
 
