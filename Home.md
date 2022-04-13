@@ -5,4 +5,4 @@
 ## 目录
 
 * [nacos](https://github.com/zhang-jianqiang/microplugin/wiki/nacos)
-* [https://github.com/zhang-jianqiang/microplugin/wiki/micro2nacos](micro2nacos)
+* [micro2nacos](https://github.com/zhang-jianqiang/microplugin/wiki/micro2nacos)
